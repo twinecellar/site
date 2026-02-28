@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daniel Thompson</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg: #0c0c0e;
+      --surface: #141416;
+      --border: #222226;
+      --text: #e8e8ea;
+      --muted: #666;
+      --accent: #6c8fff;
+      --accent-dim: rgba(108, 143, 255, 0.08);
+    }
+
+    html {
+      font-size: 16px;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 80px 24px;
+    }
+
+    main {
+      width: 100%;
+      max-width: 560px;
+    }
+
+    /* Header */
+    .header {
+      margin-bottom: 64px;
+    }
+
+    .name {
+      font-size: 1.5rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .bio {
+      font-size: 0.9375rem;
+      color: var(--muted);
+    }
+
+    /* Section */
+    .section-label {
+      font-size: 0.6875rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    /* Projects */
+    .projects {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .projects li a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      color: var(--text);
+      border: 1px solid transparent;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .projects li a:hover {
+      background: var(--accent-dim);
+      border-color: var(--border);
+    }
+
+    .project-name {
+      font-size: 0.9375rem;
+      font-weight: 450;
+    }
+
+    .project-arrow {
+      color: var(--muted);
+      font-size: 0.875rem;
+      transition: transform 0.15s ease, color 0.15s ease;
+    }
+
+    .projects li a:hover .project-arrow {
+      transform: translate(2px, -2px);
+      color: var(--accent);
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 80px;
+      font-size: 0.8125rem;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="header">
+      <h1 class="name">Daniel Thompson</h1>
+      <p class="bio">Some projects I've worked on.</p>
+    </header>
+
+    <section>
+      <p class="section-label">Projects</p>
+      <ul class="projects">
+        <li>
+          <a href="https://www.surfline.com/lp/whatsnew/home" target="_blank" rel="noopener noreferrer">
+            <span class="project-name">Surfline Cam Matching</span>
+            <span class="project-arrow">↗</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Built with GitHub Pages</p>
+    </footer>
+  </main>
+</body>
+</html>
